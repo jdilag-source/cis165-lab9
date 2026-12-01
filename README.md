@@ -15,4 +15,12 @@ How is changing the array different from printing it backward?
 How did you check odd length, even length, and a single-element array?
 -Checked the odd length using the two swaps in the nine element example. Even length I used a 4 element array [1,2,3,4] and for a single element array, SIZE / 2 is 0, so the loop never runs and [5] stays [5]. 
 
+Some Examples:
+Original array: 24 11 34 91 21 80 1 39 87 2 
+Reversed array: 2 87 39 1 80 21 91 34 11 24 
 
+Original array: 42 67 81 87 85 20 24 60 23 43 
+Reversed array: 43 23 60 24 20 85 87 81 67 42 
+
+Original array: 53 76 10 19 36 29 83 51 3 93 
+Reversed array: 93 3 51 83 29 36 19 10 76 53 
